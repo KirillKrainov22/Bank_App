@@ -1,0 +1,82 @@
+{
+  "accounts" : {
+    "459b611a-ba70-4ad4-bc8a-bac283166b45" : {
+      "accountId" : "459b611a-ba70-4ad4-bc8a-bac283166b45",
+      "ownerName" : "kirill krainov",
+      "balance" : 12262.0,
+      "accountNumber" : "22001232456",
+      "bic" : "12492343",
+      "kpp" : "13423432",
+      "transactions" : [ {
+        "type" : "DEPOSIT",
+        "amount" : 15000.0,
+        "timestamp" : [ 2025, 10, 8, 17, 41, 58, 457296000 ],
+        "balanceAfter" : 15000.0
+      }, {
+        "type" : "WITHDRAWAL",
+        "amount" : 2738.0,
+        "timestamp" : [ 2025, 10, 8, 19, 49, 7, 926663000 ],
+        "balanceAfter" : 12262.0
+      } ]
+    },
+    "65c7e9be-89b5-49fb-9e1f-2f1389cb93d4" : {
+      "accountId" : "65c7e9be-89b5-49fb-9e1f-2f1389cb93d4",
+      "ownerName" : "1232312",
+      "balance" : 0.0,
+      "accountNumber" : "dgfrw",
+      "bic" : "drwef",
+      "kpp" : "qefew",
+      "transactions" : [ ]
+    },
+    "7a55a23a-8ba0-4b94-bbaf-774cd5d114bf" : {
+      "accountId" : "7a55a23a-8ba0-4b94-bbaf-774cd5d114bf",
+      "ownerName" : "кирилл крайнов",
+      "balance" : 1.2344543436E10,
+      "accountNumber" : "2324324124141243423",
+      "bic" : "123456789",
+      "kpp" : "123456789",
+      "transactions" : [ {
+        "type" : "DEPOSIT",
+        "amount" : 1.2344543436E10,
+        "timestamp" : [ 2025, 10, 8, 18, 2, 16, 602148000 ],
+        "balanceAfter" : 1.2344543436E10
+      } ]
+    },
+    "a6e0d045-a969-46db-9467-39d9ec168e32" : {
+      "accountId" : "a6e0d045-a969-46db-9467-39d9ec168e32",
+      "ownerName" : "кирилл крайнов",
+      "balance" : 0.0,
+      "accountNumber" : "2324324124141243423",
+      "bic" : "123456789",
+      "kpp" : "123456789",
+      "transactions" : [ ]
+    },
+    "1a4a7629-2b7c-43ee-9c35-cb2eafacca11" : {
+      "accountId" : "1a4a7629-2b7c-43ee-9c35-cb2eafacca11",
+      "ownerName" : "бэн",
+      "balance" : 0.0,
+      "accountNumber" : "1214235231",
+      "bic" : "123456780",
+      "kpp" : "123456780",
+      "transactions" : [ ]
+    },
+    "225fb738-d05b-488a-9906-03618123b8a4" : {
+      "accountId" : "225fb738-d05b-488a-9906-03618123b8a4",
+      "ownerName" : "kirya",
+      "balance" : 0.0,
+      "accountNumber" : "12341",
+      "bic" : "123456791",
+      "kpp" : "528362781",
+      "transactions" : [ ]
+    },
+    "be833c9c-0b6f-4ae2-93bd-2db96f2f2281" : {
+      "accountId" : "be833c9c-0b6f-4ae2-93bd-2db96f2f2281",
+      "ownerName" : "jack",
+      "balance" : 0.0,
+      "accountNumber" : "1234435125423",
+      "bic" : "000000000",
+      "kpp" : "000000000",
+      "transactions" : [ ]
+    }
+  }
+}
